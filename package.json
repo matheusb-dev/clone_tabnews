@@ -1,0 +1,25 @@
+{
+  "name": "clone_tabnews",
+  "version": "1.0.0",
+  "description": "Um projeto para aprender a fazer, de foa a fora, um projeto do ZERO. Incluindo a Implementação do https://www.tabnews.com.br/ para o https://curso.dev/",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matheusb-dev/clone_tabnews.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/matheusb-dev/clone_tabnews/issues"
+  },
+  "homepage": "https://github.com/matheusb-dev/clone_tabnews#readme",
+  "dependencies": {
+    "next": "^13.1.6",
+    "react": "^18.2.0"
+  }
+}
